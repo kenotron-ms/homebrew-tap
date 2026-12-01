@@ -5,21 +5,21 @@
 class Muxterm < Formula
   desc "Web-first terminal multiplexer with MCP agent integration"
   homepage "https://github.com/kenotron-ms/muxterm"
-  version "0.52.240"
+  version "0.52.242"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kenotron-ms/muxterm/releases/download/v0.52.240/muxterm_darwin_amd64.tar.gz"
-      sha256 "3aef3e9aa62644755db0f0b80a1636fdeb28442471f6800d34dd1ffb361bbfb0"
+      url "https://github.com/kenotron-ms/muxterm/releases/download/v0.52.242/muxterm_darwin_amd64.tar.gz"
+      sha256 "ae0a1fdd00e213ed9fdabd6eceef9c5085acc6674602c76c95af3da9d81532f4"
 
       define_method(:install) do
         bin.install "muxterm"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kenotron-ms/muxterm/releases/download/v0.52.240/muxterm_darwin_arm64.tar.gz"
-      sha256 "aec3fd530b149f4ada99f0214b5bc711750ee31376af830a7243f49e735fb0da"
+      url "https://github.com/kenotron-ms/muxterm/releases/download/v0.52.242/muxterm_darwin_arm64.tar.gz"
+      sha256 "8d3fcb94f4fb6e5b778bac21334adde039259791f6fd10e33834063edafa8f43"
 
       define_method(:install) do
         bin.install "muxterm"
@@ -29,8 +29,8 @@ class Muxterm < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kenotron-ms/muxterm/releases/download/v0.52.240/muxterm_linux_amd64.tar.gz"
-      sha256 "0b295283555ace36e4942d7eca8adcb2dcf276bdbe245f40551a8af4c7196f5b"
+      url "https://github.com/kenotron-ms/muxterm/releases/download/v0.52.242/muxterm_linux_amd64.tar.gz"
+      sha256 "eff83f39877d8eb98d7b6b198d64e64c06cde9b4ca79d66e7add21bcbf4399d5"
       define_method(:install) do
         bin.install "muxterm"
       end
