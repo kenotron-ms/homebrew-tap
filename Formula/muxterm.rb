@@ -5,21 +5,21 @@
 class Muxterm < Formula
   desc "Web-first terminal multiplexer with MCP agent integration"
   homepage "https://github.com/kenotron-ms/muxterm"
-  version "0.52.289"
+  version "0.52.290"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kenotron-ms/chiso/releases/download/v0.52.289/chiso_darwin_amd64.tar.gz"
-      sha256 "3dc746ee7dbd6ddca280aa09d31a6a9dde8c73b47e39519d3c196522bb49b02b"
+      url "https://github.com/kenotron-ms/chiso/releases/download/v0.52.290/chiso_darwin_amd64.tar.gz"
+      sha256 "6adeca21ee4cdb96f1a5d4639329d7c940555c721e087b487a2c01a628ed305d"
 
       define_method(:install) do
         bin.install "muxterm"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kenotron-ms/chiso/releases/download/v0.52.289/chiso_darwin_arm64.tar.gz"
-      sha256 "9eda47bf7aa05ea21d15f5a6dfeb0af861af80cee760e8437ce4ae5fa30d87db"
+      url "https://github.com/kenotron-ms/chiso/releases/download/v0.52.290/chiso_darwin_arm64.tar.gz"
+      sha256 "7c52b863b6d39e19d682be72f9157f5a807e4715db0105fd1f2f14424d786e53"
 
       define_method(:install) do
         bin.install "muxterm"
@@ -29,8 +29,8 @@ class Muxterm < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kenotron-ms/chiso/releases/download/v0.52.289/chiso_linux_amd64.tar.gz"
-      sha256 "ead974541d36607ad7fc1719c1172565125e6519a26d4920246a7ffd782af326"
+      url "https://github.com/kenotron-ms/chiso/releases/download/v0.52.290/chiso_linux_amd64.tar.gz"
+      sha256 "2f91b027bcd0cdf89b9abf3c57b6dab2a90da4851284f2eca042090f2c88c734"
       define_method(:install) do
         bin.install "muxterm"
       end
