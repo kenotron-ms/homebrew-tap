@@ -5,28 +5,28 @@
 class Muxterm < Formula
   desc "Chiso workspace for AI conversations, tasks, files and terminals"
   homepage "https://chiso.ai"
-  version "0.60.50"
+  version "0.60.51"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kenotron-ms/chiso/releases/download/v0.60.50/chiso_darwin_amd64.tar.gz"
-      sha256 "71419ac127f3948dd09995243b3771a8de2978670918621d5052c374131adce0"
+      url "https://github.com/kenotron-ms/chiso/releases/download/v0.60.51/chiso_darwin_amd64.tar.gz"
+      sha256 "b3b316433ca5fdf9244dc42ef8dd61320279d0f39eb252950ea3d9b343f8a64d"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kenotron-ms/chiso/releases/download/v0.60.50/chiso_darwin_arm64.tar.gz"
-      sha256 "cd723a57284a661ecd50c5e0bd5172ab451ec6f06b64b0397d61fc2cf4c6f0a7"
+      url "https://github.com/kenotron-ms/chiso/releases/download/v0.60.51/chiso_darwin_arm64.tar.gz"
+      sha256 "4c420f3edd200bd7b89437ee7b4fc0589b4e6a01f9f482245da3597d692a08ad"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kenotron-ms/chiso/releases/download/v0.60.50/chiso_linux_amd64.tar.gz"
-      sha256 "08bb678dbb807c69dccec836b3d4410c056b47d6ec6a333c8356da77629a7791"
+      url "https://github.com/kenotron-ms/chiso/releases/download/v0.60.51/chiso_linux_amd64.tar.gz"
+      sha256 "f6f3d07a3e492efb5b2140cb91c175b77d09eec2c74aff300d7bde11fd557781"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kenotron-ms/chiso/releases/download/v0.60.50/chiso_linux_arm64.tar.gz"
-      sha256 "878a4c94b60f34bb2adc8ee7b90487bc763f6f9e34cdad91a644ea5a8654c26b"
+      url "https://github.com/kenotron-ms/chiso/releases/download/v0.60.51/chiso_linux_arm64.tar.gz"
+      sha256 "a0660bb36677b6eae6ab21c13488415215343abeadb11f44729b4568eeaa4885"
     end
   end
 
